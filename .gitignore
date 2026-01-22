@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Data outputs (DON'T UPLOAD)
+data/argo.db
+data/faiss_index/
+data/argo_raw/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

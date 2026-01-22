@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+xarray
+netCDF4
+plotly
+faiss-cpu
+sentence-transformers
+requests
+tf-keras
